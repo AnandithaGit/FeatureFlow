@@ -1,0 +1,6 @@
+# Core dependencies; extend as implementation progresses.
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
