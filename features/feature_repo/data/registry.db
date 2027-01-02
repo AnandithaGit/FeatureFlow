@@ -1,0 +1,54 @@
+
+B
+"
+__dummy"
+__dummy_idJfeatureflow
+ÂÄãÙğ¼©ÉÂÄãÙğ¼©É
+E
+%
+customer"
+CustomerIDJfeatureflow
+ÂÄãÙÀ‘“ÉŠÅãÙØ—Šˆ1"$feb81614-6a2c-4714-b33a-3ede5019617a*¦ÆãÙ˜İË·2‰
+æ
+customer_featuresfeatureflowcustomer"
+Recency"
+	Frequency"
+Monetary"
+AvgQuantity"
+ProductDiversity"
+AvgOrderValue2€ç„:³event_timestampZ0.../../data/processed/customer_features.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢customer_features_source’ŠÅãÙ¸¬¸å"ŠÅãÙ¸¬¸å@b
+
+CustomerID’latest
+ÂÄãÙÈ·½ÉŠÅãÙ ªˆ Rİ
+Ú
+,feast.infra.online_stores.sqlite.SqliteTable"©
+‡C:\Users\Admin\OneDrive\Documents\Desktop\KL\3-2\PlacementProjects\ml-feature-store-pipeline\features\feature_repo\data\online_store.dbfeatureflow_customer_featuresbÁevent_timestampZ0.../../data/processed/customer_features.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢customer_features_sourceªfeatureflow’ÂÄãÙàı¿–"ÂÄãÙ˜êŞÈŠ-
+
+featureflow
+ÂÄãÙ º”—ÂÄãÙ º”—’â
+ì
+customer_featuresfeatureflow"feature_view*‡
+æ
+customer_featuresfeatureflowcustomer"
+Recency"
+	Frequency"
+Monetary"
+AvgQuantity"
+ProductDiversity"
+AvgOrderValue2€ç„:³event_timestampZ0.../../data/processed/customer_features.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢customer_features_source’ÂÄãÙàı¿–"ÂÄãÙ˜êŞÈ@b
+
+CustomerID’latest
+ÂÄãÙÈ·½ÉÂÄãÙÈ·½É2ÂÄãÙ¨´‡ÊB$86534a79-6078-4fbb-a183-6eccdb81c2e3
+ğ
+customer_featuresfeatureflow"feature_view*‰
+æ
+customer_featuresfeatureflowcustomer"
+Recency"
+	Frequency"
+Monetary"
+AvgQuantity"
+ProductDiversity"
+AvgOrderValue2€ç„:³event_timestampZ0.../../data/processed/customer_features.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢customer_features_source’ŠÅãÙ¸¬¸å"ŠÅãÙ¸¬¸å@b
+
+CustomerID’latest
+ÂÄãÙÈ·½ÉŠÅãÙ ªˆ 2ŠÅãÙà«´ŠB$de5cec72-5f3c-4b77-afa4-3c865cec09f9
